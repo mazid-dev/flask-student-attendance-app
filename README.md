@@ -1,10 +1,10 @@
-# 🎓 Flask Student Attendance App - Docker Deployment
+# Flask Student Attendance App - Docker Deployment
 
 This project focuses on the **containerization and networking** of a Flask-based Student Attendance Application. It simulates a real-world DevOps environment where a backend service communicates with a persistent MySQL database using isolated Docker networks.
 
 ---
 
-## 🏗️ Project Overview
+## Project Overview
 The goal of this phase was to move beyond simple containers and implement **multi-container communication**, environment variable management, and resource monitoring.
 
 ### Key Implementations:
@@ -15,7 +15,7 @@ The goal of this phase was to move beyond simple containers and implement **mult
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 - **Backend:** Python Flask
 - **Database:** MySQL 8.0
 - **Containerization:** Docker
